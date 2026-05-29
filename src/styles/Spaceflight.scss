@@ -1,0 +1,85 @@
+.article__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.article__item {
+    background: #ffffff71;
+    color: rgb(0, 0, 0);
+    border: #ffffff00;
+    border-radius: 50px;
+    padding: 50px 10px;
+    padding: 20px;
+    -webkit-box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 5px rgba(0, 145, 255, 0.061);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 5px rgba(0, 145, 255, 0.061);
+    cursor: pointer;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.search__btn {
+    background: #ffffff71;
+    color: rgb(0, 0, 0);
+    border: #ffffff00;
+    border-radius: 50px;
+    padding: 50px 10px;
+    padding: 10px;
+    -webkit-box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 5px rgba(0, 145, 255, 0.061);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 5px rgba(0, 145, 255, 0.061);
+    cursor: pointer;
+    -webkit-transition: background-color 0.1s ease-in-out;
+    -o-transition: background-color 0.1s ease-in-out;
+    transition: background-color 0.1s ease-in-out;
+
+    &:hover {
+        background-color: #0000006f;
+        border: white;
+        fill: white;
+        color: white;
+
+    }
+}
+
+.search__inp {
+    -webkit-box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 5px rgba(0, 145, 255, 0.061);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), inset 0 2px 5px rgba(0, 145, 255, 0.061);
+    -webkit-transition: background-color 0.1s ease-in-out;
+    -o-transition: background-color 0.1s ease-in-out;
+    transition: background-color 0.1s ease-in-out;
+    border: rgb(72, 72, 72) 1px solid;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+.item__img {
+    border-radius: 50px;
+}
+
+.loading {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #000000a6;
+    border-bottom-color: #ff3c00a7;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
